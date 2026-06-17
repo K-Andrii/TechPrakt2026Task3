@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "Symfony Salary API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Salaries",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "url": { "raw": "http://localhost:8001/api/salaries" }
+      }
+    },
+    {
+      "name": "Create Salary",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Accept", "value": "application/json" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"employee_name\": \"Andrii Kaleniuk\",\n    \"amount\": 3000.00,\n    \"paid_at\": \"2026-06-17\"\n}"
+        },
+        "url": { "raw": "http://localhost:8001/api/salaries" }
+      }
+    },
+    {
+      "name": "Update Salary (Patch)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Accept", "value": "application/json" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"amount\": 3200.00\n}"
+        },
+        "url": { "raw": "http://localhost:8001/api/salaries/1" }
+      }
+    },
+    {
+      "name": "Delete Salary",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "url": { "raw": "http://localhost:8001/api/salaries/1" }
+      }
+    }
+  ]
+}

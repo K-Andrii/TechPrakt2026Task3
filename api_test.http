@@ -1,0 +1,29 @@
+### LARAVEL: Створити зарплату
+POST http://localhost:8000/api/salaries
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employee_name": "Andrii Kaleniuk",
+  "amount": 2500.00,
+  "paid_at": "2026-06-17"
+}
+
+### LARAVEL: Отримати всі зарплати
+GET http://localhost:8000/api/salaries
+Accept: application/json
+
+### =======================================
+
+### SYMFONY: Створити зарплату
+POST http://localhost:8001/api/salaries
+Content-Type: application/json
+
+{
+  "employee_name": "Andrii Kaleniuk",
+  "amount": 3000.00,
+  "paid_at": "2026-06-17"
+}
+
+### SYMFONY: Отримати всі зарплати
+GET http://localhost:8001/api/salaries
